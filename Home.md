@@ -3,7 +3,7 @@
 En général, les noms en chinois sont transcrits des caractères chinois en pinyin.
 Le pinyin est une version alphabétique "approchée" de la prononciation des caractères chinois
 
-Le pinyin emploie donc les 26 lettres de l'alphabet avec des diacritiques sur certaines lettres. Une diacritique est un petit symbole qu'on ajoute à une lettre existante : exemple "é" ou "ç"
+Le pinyin emploie donc les 26 lettres de l'alphabet avec des diacritiques sur certaines lettres. Une diacritique est un petit symbole qu'on ajoute à une lettre existante : exemple "**é**" ou **"ç"**
 
 ## Les voyelles
 Pour les voyelles, on prononce
