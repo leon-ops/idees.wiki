@@ -35,9 +35,10 @@ Pour les voyelles, on prononce
 
 **s**: se prononce comme dans "ce" ou "ceux-ci"
 
-**j**: se prononce comme ti comme dans tigre ou tisserand, donc ja se prononce "tia" (qui veut dire maison chinois)
+**j**: se prononce comme ti comme dans tigre ou tisserand, donc ja se prononce "tia" (qui signifie maison en chinois)
 
-**x**: comme dans "ch" par exemple xa se prononce "chat" (nb comme en galicien xunta de galicia)
+**x**: comme dans "ch" par exemple xa se prononce "chat" (nb comme en galicien xunta de galicia) ou encore le footballer xavi
+
 **w**: se prononce "woue" ou encore "ouais" ou encore comme le wh anglais dans "why" ou "well". Il ne se prononce jamais comme un v.
 
 **r**: le plus proche serait le th anglais, ru se prononce "thu"
@@ -55,6 +56,22 @@ Pour les voyelles, on prononce
 **an** : ne se prononce surtout pas comme 'an' dans "il a 10 ans", mais plutot comme Anne
 **en**: ne se prononce surtout pas comme 'enfant', mais plutot comme "eune"  dans "jeune"
 
+**ai**: se prononce "a-i" "aï" dans "Baïkal"
+**ei**: se prononce comme en français dans "meilleur"
+**in**: comme en anglais "in"
+
 **ang** : se prononce comme "an" ci-dessus, mais une légère nasalisation de 5%, dans une première approche on peut le prononcer comme 'an'
 Donc Wang se "Wan" (à l'anglaise). Attention le g ne se prononce jamais à la fin d'un mot
+**eng** : se prononce comme "en" ci-dessus, mais une légère nasalisation de 5%, dans une première approche on peut le prononcer comme 'en'. 
+Meng se prononce "Meun" (attention : répétition le g ne se prononce jamais)
 
+Test :
+
+Mao Ze Dong 
+Xi Jin ping
+Wang
+
+Réponse
+Mao Ze Dong  "Mao Tze Ton"
+Xi Jin ping: "Chi Tin Pin'
+Wang:  "Wan"
