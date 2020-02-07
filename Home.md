@@ -15,8 +15,8 @@ Pour les voyelles, on prononce
 **ü**  le u tréma se prononce comme u comme en allemand  "Früh"
 
 ## Les consonnes:
-### Commençons par le plus simple:
-**f,l,m,n **: comme en français
+### Commençons par le plus simple et le plus facile:
+**f,l,m,n**: comme en français
 
 ### Les lettres légèrement plus compliquées
 
